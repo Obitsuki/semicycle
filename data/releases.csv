@@ -4035,3 +4035,6 @@ fetched_at,series,period,value,kind
 2026-11-26,fred.A34SNO,2026-10,31189.0,new
 2026-11-26,fred.A34STI,2026-09,69043.0,revised
 2026-11-26,fred.A34STI,2026-10,69056.0,new
+2026-11-30,kosis.semi_inv_sa,2026-09,108.1,revised
+2026-11-30,kosis.semi_inv_sa,2026-10,121.3,new
+2026-11-30,kosis.semi_ship_sa,2026-10,186.7,new
