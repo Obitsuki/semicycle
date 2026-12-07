@@ -1,8 +1,8 @@
 {
  "customs": {
   "error": null,
-  "last_attempt": "2026-12-06",
-  "last_success": "2026-12-06",
+  "last_attempt": "2026-12-07",
+  "last_success": "2026-12-07",
   "latest_period": {
    "customs.equip_import_usd": "2026-10",
    "customs.ic_export_usd": "2026-10"
@@ -12,8 +12,8 @@
  },
  "dart": {
   "error": null,
-  "last_attempt": "2026-12-06",
-  "last_success": "2026-12-06",
+  "last_attempt": "2026-12-07",
+  "last_success": "2026-12-07",
   "latest_period": {
    "dart.samsung.cogs": "2026Q3",
    "dart.samsung.equity_parent": "2026Q3",
@@ -30,9 +30,9 @@
   "rows": 434
  },
  "ecos": {
-  "error": "FetchError: https://ecos.bok.or.kr/api/StatisticSearch/***/json/kr/1/10000/402Y016/M/200001/209912/30911201AA/D -> URLError(TimeoutError('timed out'))",
-  "last_attempt": "2026-12-06",
-  "last_success": "2026-12-05",
+  "error": null,
+  "last_attempt": "2026-12-07",
+  "last_success": "2026-12-07",
   "latest_period": {
    "ecos.dram_usd": "2026-10",
    "ecos.flash_usd": "2026-10"
@@ -42,8 +42,8 @@
  },
  "fred": {
   "error": null,
-  "last_attempt": "2026-12-06",
-  "last_success": "2026-12-06",
+  "last_attempt": "2026-12-07",
+  "last_success": "2026-12-07",
   "latest_period": {
    "fred.A34SNO": "2026-10",
    "fred.A34STI": "2026-10"
@@ -53,8 +53,8 @@
  },
  "kosis": {
   "error": null,
-  "last_attempt": "2026-12-06",
-  "last_success": "2026-12-06",
+  "last_attempt": "2026-12-07",
+  "last_success": "2026-12-07",
   "latest_period": {
    "kosis.semi_inv_sa": "2026-10",
    "kosis.semi_ship_sa": "2026-10"
@@ -64,8 +64,8 @@
  },
  "sec": {
   "error": null,
-  "last_attempt": "2026-12-06",
-  "last_success": "2026-12-06",
+  "last_attempt": "2026-12-07",
+  "last_success": "2026-12-07",
   "latest_period": {
    "sec.AMZN.capex": "2026-09-30",
    "sec.GOOGL.capex": "2026-09-30",
